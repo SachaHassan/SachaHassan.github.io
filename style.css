@@ -45,8 +45,10 @@ select{font:500 14px Arial,sans-serif;color:var(--text);background:#22241f;borde
 .card details{width:100%;margin:0 0 20px;font-size:13px;color:var(--text)}
 .card summary{cursor:pointer;color:var(--accent);font-weight:700}
 .card details p{margin:12px 0 0}
-.card>a,.fork-links{margin-top:auto;font-size:13px;font-weight:700}
-.fork-links{display:flex;flex-wrap:wrap;gap:10px}
+.card>a,.card-actions,.fork-links{margin-top:auto;font-size:13px;font-weight:700}
+.card-actions,.fork-links{display:flex;flex-wrap:wrap;gap:10px 20px}
+.card-actions .demo-link{color:var(--accent)}
+.card-actions .demo-link:hover{color:#e5ffac}
 .empty-state{color:var(--muted);padding:24px 0}
 .outro{margin:0 7% 100px;padding:70px;background:#20251a;border:1px solid #414a33}
 .outro h2{margin-bottom:25px}.outro>p:not(.eyebrow){margin-bottom:28px}
