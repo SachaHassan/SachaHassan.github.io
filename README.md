@@ -1,9 +1,9 @@
 # Portfolio
 
-Site statique des projets publics de [SachaHassan](https://github.com/SachaHassan), publié avec GitHub Pages : https://sachahassan.github.io/
+A static portfolio of [SachaHassan's](https://github.com/SachaHassan) public projects, published with GitHub Pages at https://sachahassan.github.io/.
 
-## Modifier les projets
+## Editing projects
 
-Les fiches sont dans `index.html`. Pour ajouter ou modifier un projet, renseigner son contexte dans `data-category` et ses technologies dans `data-tech` (identifiants séparés par des espaces). Les valeurs correspondent aux options des filtres dans la même page. Les forks sont indiqués comme tels.
+Project cards live in `index.html`. When adding or editing a project, set its context in `data-category` and its technologies in `data-tech` (space-separated identifiers). These values correspond to the filter options in the same page. Forks are identified as such.
 
-Le site ne référence pas de dépôts privés. Pour le prévisualiser, ouvrir `index.html` dans un navigateur ; aucun outil de compilation ni dépendance n'est nécessaire.
+The site does not reference private repositories. To preview it, open `index.html` in a browser; no build tools or dependencies are required.

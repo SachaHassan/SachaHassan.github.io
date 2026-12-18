@@ -1,52 +1,53 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio des projets publics de SachaHassan : projets personnels, universitaires et événements.">
+  <meta name="description" content="Explore Sacha's software projects, from interactive web apps and Discord bots to backend systems.">
   <meta name="color-scheme" content="dark">
-  <title>SachaHassan — Projets & explorations</title>
+  <title>SachaHassan — Software Projects &amp; Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="SachaHassan, accueil">SH<span>.</span></a>
-    <nav aria-label="Navigation principale">
-      <a href="#projets">Projets</a>
+    <a class="brand" href="#accueil" aria-label="SachaHassan, home">SH<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projets">Projects</a>
       <a href="https://github.com/SachaHassan">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main id="accueil">
     <section class="hero" aria-labelledby="titre">
-      <p class="eyebrow"><span class="dot"></span> PORTFOLIO / PROJETS PUBLICS</p>
-      <h1 id="titre">Des idées.<br><em>Du code.</em><br>Des projets.</h1>
+      <p class="eyebrow"><span class="dot"></span> SACHA / SOFTWARE PROJECTS</p>
+      <h1 id="titre">Ideas into<br><em>working</em><br>software.</h1>
       <div class="hero-bottom">
-        <p>Je suis Sacha. Voici une sélection de mes projets personnels, travaux universitaires et explorations techniques.</p>
-        <a class="primary-link" href="#projets">Explorer les projets <span aria-hidden="true">↘</span></a>
+        <p>Hi, I'm Sacha. I enjoy building things that bring ideas to life — from interactive web apps to bots and backend systems.</p>
+        <a class="primary-link" href="#projets">Explore my work <span aria-hidden="true">↘</span></a>
       </div>
+      <div class="hero-focus" aria-label="Areas explored"><span>WEB APPS</span><span>DISCORD BOTS</span><span>BACKEND SYSTEMS</span></div>
       <span class="hero-number" aria-hidden="true">01 / 02</span>
     </section>
 
     <section id="projets" class="projects" aria-labelledby="projets-titre">
       <div class="section-heading">
-        <div><p class="eyebrow">01 / LE CATALOGUE</p><h2 id="projets-titre">Les projets<span>.</span></h2></div>
-        <p>Parcourez les dépôts par contexte ou par technologie. Les forks sont signalés.</p>
+        <div><p class="eyebrow">01 / SELECTED WORK &amp; BEYOND</p><h2 id="projets-titre">Made to explore<span>.</span></h2></div>
+        <p>Start with the highlighted projects, then explore the rest by context or technology. Forks are clearly marked.</p>
       </div>
-      <div class="filters" aria-label="Filtres des projets">
-        <label>Contexte
+      <div class="filters" aria-label="Project filters">
+        <label>Context
           <select id="category">
-            <option value="">Tous les contextes</option>
-            <option value="personnel">Personnel</option>
-            <option value="universitaire">Universitaire</option>
-            <option value="evenement">Événement</option>
-            <option value="exploration">Autres & explorations</option>
+            <option value="">All contexts</option>
+            <option value="personnel">Personal</option>
+            <option value="universitaire">Academic</option>
+            <option value="evenement">Events</option>
+            <option value="exploration">Other &amp; explorations</option>
           </select>
         </label>
-        <label>Technologie
+        <label>Technology
           <select id="technology">
-            <option value="">Toutes les technologies</option>
+            <option value="">All technologies</option>
             <option value="javascript">JavaScript</option>
             <option value="react">React</option>
             <option value="angular">Angular</option>
@@ -60,99 +61,102 @@
       </div>
       <div class="project-grid" id="project-grid">
         <article class="card featured" data-category="personnel" data-tech="javascript node">
-          <div class="card-top"><span>PERSONNEL · BOT</span><span>01</span></div>
-          <h3>ScheduleBOT</h3><p>Un bot Discord de planification pour les organisations esport.</p>
+          <div class="card-top"><span>FEATURED · PERSONAL · BOT</span><span>01</span></div>
+          <h3>ScheduleBOT</h3><p>Bringing scheduling into Discord for esports teams.</p>
           <div class="tags"><span>JavaScript</span><span>Node.js</span><span>discord.js</span></div>
-          <a href="https://github.com/SachaHassan/ScheduleBOT">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <details><summary>Inside the project</summary><p>Discord commands handle scheduling and planning, with reminders and a supporting API.</p></details>
+          <a href="https://github.com/SachaHassan/ScheduleBOT" aria-label="View ScheduleBOT on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card featured" data-category="personnel" data-tech="javascript html">
-          <div class="card-top"><span>PERSONNEL · APPRENTISSAGE</span><span>02</span></div>
-          <h3>Nihongo-o-manabu</h3><p>Apprendre le japonais en pratiquant le tracé des caractères dans le navigateur.</p>
+          <div class="card-top"><span>FEATURED · PERSONAL · LEARNING</span><span>02</span></div>
+          <h3>Nihongo-o-manabu</h3><p>Making Japanese character practice hands-on in the browser.</p>
           <div class="tags"><span>JavaScript</span><span>Canvas</span><span>HTML / CSS</span></div>
-          <a href="https://github.com/SachaHassan/Nihongo-o-manabu">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <details><summary>Inside the project</summary><p>Practice kana and kanji by drawing on a canvas, with audio and a local scoring system.</p></details>
+          <a href="https://github.com/SachaHassan/Nihongo-o-manabu" aria-label="View Nihongo-o-manabu on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card featured" data-category="personnel" data-tech="java devops">
-          <div class="card-top"><span>PERSONNEL · MICROSERVICES</span><span>03</span></div>
-          <h3>GameNight</h3><p>Une architecture de microservices autour de l'organisation de soirées de jeux.</p>
+          <div class="card-top"><span>FEATURED · PERSONAL · BACKEND</span><span>03</span></div>
+          <h3>GameNight</h3><p>Exploring microservices through a game-night backend.</p>
           <div class="tags"><span>Java</span><span>Spring Boot</span><span>Kubernetes</span></div>
-          <a href="https://github.com/SachaHassan/GameNight">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <details><summary>Inside the project</summary><p>Spring Boot services use Eureka for discovery, Prometheus and Grafana for monitoring, and Kubernetes manifests for deployment.</p></details>
+          <a href="https://github.com/SachaHassan/GameNight" aria-label="View GameNight on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="universitaire" data-tech="javascript react node">
-          <div class="card-top"><span>UNIVERSITAIRE · JEU WEB</span><span>04</span></div>
-          <h3>EmpireExpress</h3><p>Projet académique de jeu web avec communication en temps réel.</p>
+          <div class="card-top"><span>ACADEMIC · WEB GAME</span><span>04</span></div>
+          <h3>EmpireExpress</h3><p>An academic web game with real-time communication.</p>
           <div class="tags"><span>React</span><span>Express</span><span>Socket.IO</span></div>
-          <a href="https://github.com/SachaHassan/EmpireExpress">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/EmpireExpress" aria-label="View EmpireExpress on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="universitaire" data-tech="angular">
-          <div class="card-top"><span>UNIVERSITAIRE · FRONTEND</span><span>05</span></div>
-          <h3>M1 MIAGE · Front</h3><p>Interface Angular du projet M1 MIAGE.</p>
+          <div class="card-top"><span>ACADEMIC · FRONTEND</span><span>05</span></div>
+          <h3>M1 MIAGE · Frontend</h3><p>An Angular interface for an M1 MIAGE project.</p>
           <div class="tags"><span>Angular</span><span>TypeScript</span></div>
-          <a href="https://github.com/SachaHassan/M1MIAGE_Front">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/M1MIAGE_Front" aria-label="View M1 MIAGE Frontend on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="universitaire" data-tech="javascript node">
-          <div class="card-top"><span>UNIVERSITAIRE · API</span><span>06</span></div>
-          <h3>M1 MIAGE · API</h3><p>API Node.js et Express associée au projet M1 MIAGE.</p>
+          <div class="card-top"><span>ACADEMIC · API</span><span>06</span></div>
+          <h3>M1 MIAGE · API</h3><p>The Node.js and Express API paired with the M1 MIAGE frontend.</p>
           <div class="tags"><span>Express</span><span>MongoDB</span><span>Node.js</span></div>
-          <a href="https://github.com/SachaHassan/M1MIAGE2024_2025_API">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/M1MIAGE2024_2025_API" aria-label="View M1 MIAGE API on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="evenement" data-tech="javascript react">
-          <div class="card-top"><span>ÉVÉNEMENT · NUIT DE L'INFO</span><span>07</span></div>
-          <h3>Le Village Numérique Résistant</h3><p>Des outils pour un numérique éducatif inclusif, responsable et durable. Nuit de l'Info 2025.</p>
+          <div class="card-top"><span>EVENT · NUIT DE L'INFO</span><span>07</span></div>
+          <h3>Le Village Numérique Résistant</h3><p>Tools for a more inclusive, responsible, and sustainable digital environment in education. Created for Nuit de l'Info 2025.</p>
           <div class="tags"><span>React</span><span>Vite</span></div>
-          <a href="https://github.com/SachaHassan/N2I_Les_Retraites">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/N2I_Les_Retraites" aria-label="View Le Village Numérique Résistant on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="exploration" data-tech="javascript react">
-          <div class="card-top"><span>EXPLORATION · APPLICATION WEB</span><span>08</span></div>
-          <h3>ShareMeat</h3><p>Une application web autour du partage de plats.</p>
+          <div class="card-top"><span>EXPLORATION · WEB APP</span><span>08</span></div>
+          <h3>ShareMeat</h3><p>A web app centered on sharing meals.</p>
           <div class="tags"><span>React</span><span>Vite</span></div>
-          <a href="https://github.com/SachaHassan/ShareMeat">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/ShareMeat" aria-label="View ShareMeat on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="universitaire" data-tech="javascript html">
-          <div class="card-top"><span>UNIVERSITAIRE · JEU WEB</span><span>09</span></div>
-          <h3>Biscuit Smash</h3><p>Un jeu d'alignement de biscuits réalisé dans le cadre de TP3Web.</p>
+          <div class="card-top"><span>ACADEMIC · WEB GAME</span><span>09</span></div>
+          <h3>Biscuit Smash</h3><p>A match-three cookie game created for TP3Web.</p>
           <div class="tags"><span>JavaScript</span><span>HTML / CSS</span></div>
-          <a href="https://github.com/SachaHassan/TP3Web">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/TP3Web" aria-label="View Biscuit Smash on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="exploration" data-tech="javascript html">
           <div class="card-top"><span>EXPLORATION · WEB 3D</span><span>10</span></div>
-          <h3>FirstBabylonApp</h3><p>Une première exploration web autour de Babylon.js.</p>
+          <h3>FirstBabylonApp</h3><p>A first look at building for the web with Babylon.js.</p>
           <div class="tags"><span>JavaScript</span><span>Vite</span></div>
-          <a href="https://github.com/SachaHassan/FirstBabylonApp">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/FirstBabylonApp" aria-label="View FirstBabylonApp on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="universitaire" data-tech="javascript html">
-          <div class="card-top"><span>UNIVERSITAIRE · TRAVAUX DIRIGÉS</span><span>11</span></div>
-          <h3>410-Web</h3><p>Une collection de travaux dirigés en développement web.</p>
+          <div class="card-top"><span>ACADEMIC · WEB EXERCISES</span><span>11</span></div>
+          <h3>410-Web</h3><p>A collection of web development coursework exercises.</p>
           <div class="tags"><span>HTML / CSS</span><span>JavaScript</span></div>
-          <a href="https://github.com/SachaHassan/410-Web">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/410-Web" aria-label="View 410-Web on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="universitaire" data-tech="javascript java html">
-          <div class="card-top"><span>UNIVERSITAIRE · FORKS</span><span>12</span></div>
-          <h3>MIAGE · Numérique responsable</h3><p>Parcours de dépôts issus d'exercices en plusieurs étapes.</p>
+          <div class="card-top"><span>ACADEMIC · FORKS</span><span>12</span></div>
+          <h3>MIAGE · Responsible digital practices</h3><p>A series of forked repositories for a multi-step academic exercise.</p>
           <div class="tags"><span>JavaScript</span><span>Java</span><span>HTML</span><span>Forks</span></div>
-          <div class="fork-links"><a href="https://github.com/SachaHassan/miage-numres-step1-sacha">Étape 1 ↗</a><a href="https://github.com/SachaHassan/miage-numres-step2a-sacha">2a ↗</a><a href="https://github.com/SachaHassan/miage-numres-step2b-sacha">2b ↗</a><a href="https://github.com/SachaHassan/miage-numres-step3-sacha">3 ↗</a><a href="https://github.com/SachaHassan/miage-numres-step4-sacha">4 ↗</a></div>
+          <div class="fork-links"><a href="https://github.com/SachaHassan/miage-numres-step1-sacha" aria-label="View MIAGE step 1 on GitHub">Step 1 ↗</a><a href="https://github.com/SachaHassan/miage-numres-step2a-sacha" aria-label="View MIAGE step 2a on GitHub">2a ↗</a><a href="https://github.com/SachaHassan/miage-numres-step2b-sacha" aria-label="View MIAGE step 2b on GitHub">2b ↗</a><a href="https://github.com/SachaHassan/miage-numres-step3-sacha" aria-label="View MIAGE step 3 on GitHub">3 ↗</a><a href="https://github.com/SachaHassan/miage-numres-step4-sacha" aria-label="View MIAGE step 4 on GitHub">4 ↗</a></div>
         </article>
         <article class="card" data-category="evenement" data-tech="html">
-          <div class="card-top"><span>ÉVÉNEMENT · FORK</span><span>13</span></div>
-          <h3>Nuit de l'Info · BenGalaud</h3><p>Dépôt forké de l'équipe BenGalaud pour la Nuit de l'Info.</p>
+          <div class="card-top"><span>EVENT · FORK</span><span>13</span></div>
+          <h3>Nuit de l'Info · BenGalaud</h3><p>A fork of the BenGalaud team's Nuit de l'Info repository.</p>
           <div class="tags"><span>HTML</span><span>Fork</span></div>
-          <a href="https://github.com/SachaHassan/N2I-2024_Nice_BenGalaud">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/SachaHassan/N2I-2024_Nice_BenGalaud" aria-label="View Nuit de l'Info BenGalaud on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
         <article class="card" data-category="exploration" data-tech="">
           <div class="card-top"><span>EXPLORATION · FORK</span><span>14</span></div>
-          <h3>Helmet Cameras</h3><p>Fork d'un mod Lethal Company ajoutant des caméras sur les casques des joueurs.</p>
-          <div class="tags"><span>Jeu vidéo</span><span>Fork</span></div>
-          <a href="https://github.com/SachaHassan/Helmet_Cameras">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <h3>Helmet Cameras</h3><p>A fork of a Lethal Company mod that adds cameras to players' helmets.</p>
+          <div class="tags"><span>Game mod</span><span>Fork</span></div>
+          <a href="https://github.com/SachaHassan/Helmet_Cameras" aria-label="View Helmet Cameras on GitHub">View project <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-      <p id="empty-state" class="empty-state" hidden>Aucun projet ne correspond à ces filtres.</p>
+      <p id="empty-state" class="empty-state" hidden>No projects match these filters. Try another combination.</p>
     </section>
     <section class="outro">
-      <p class="eyebrow">02 / LA SUITE</p>
-      <h2>Continuons<br><em>l'exploration.</em></h2>
-      <p>Retrouvez le code, les dernières évolutions et les autres dépôts sur GitHub.</p>
-      <a class="primary-link" href="https://github.com/SachaHassan">Visiter mon profil GitHub <span aria-hidden="true">↗</span></a>
+      <p class="eyebrow">02 / KEEP EXPLORING</p>
+      <h2>Curious about<br><em>the code?</em></h2>
+      <p>Take a closer look at the repositories, follow the projects, and explore more of my work on GitHub.</p>
+      <a class="primary-link" href="https://github.com/SachaHassan">Visit my GitHub <span aria-hidden="true">↗</span></a>
     </section>
   </main>
-  <footer><span>SACHAHASSAN <span class="accent">●</span> PORTFOLIO</span><a href="#accueil">Retour en haut ↑</a></footer>
+  <footer><span>SACHAHASSAN <span class="accent">●</span> PORTFOLIO</span><a href="#accueil">Back to top ↑</a></footer>
 </body>
 </html>

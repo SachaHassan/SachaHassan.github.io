@@ -12,7 +12,7 @@ function filterProjects() {
     card.hidden = !(matchesCategory && matchesTechnology);
     if (!card.hidden) visible++;
   }
-  count.textContent = `${visible} ${visible === 1 ? 'fiche' : 'fiches'}`;
+  count.textContent = `${visible} ${visible === 1 ? 'project card' : 'project cards'}`;
   empty.hidden = visible !== 0;
 }
 
